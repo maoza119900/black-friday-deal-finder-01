@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Friday Finds — Black Friday 2026 deals, checked</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-head">
+  <a class="brand" href="#/">Friday Finds</a>
+  <p class="tagline">Black Friday 2026 deals, checked at the store — not just advertised.</p>
+</header>
+<section class="controls" aria-label="Search and filter deals">
+  <label>Search <input id="search" type="search" placeholder="Try “dyson”, “tv”, “headphones”…"></label>
+  <label>Category <select id="category"><option value="">All categories</option></select></label>
+  <label>Store <select id="store"><option value="">All stores</option></select></label>
+  <label>At least <select id="min-off">
+    <option value="0">any discount</option>
+    <option value="25">25% off</option>
+    <option value="40">40% off</option>
+    <option value="50">50% off</option>
+    <option value="60">60% off</option>
+  </select></label>
+  <label>Sort by <select id="sort">
+    <option value="discount">Biggest discount</option>
+    <option value="price">Lowest price</option>
+    <option value="verdict">Best verdict</option>
+    <option value="saving">Biggest saving</option>
+  </select></label>
+</section>
+<main id="app" aria-live="polite"></main>
+<footer>
+  <p>30 deals from 6 stores, prices checked Nov 27, 2026 (22:30 UTC). Each deal
+  names the roundup its price was read in; the store page is the final word and
+  prices can change or sell out. Friday Finds is an independent deal board, not
+  affiliated with any store named here.</p>
+</footer>
+</body>
+</html>
